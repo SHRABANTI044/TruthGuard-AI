@@ -1,0 +1,23 @@
+{
+  "name": "fake-news-detector",
+  "version": "1.0.0",
+  "description": "AI-based fake news detector for regional languages",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\" \"npm run dev:ai\"",
+    "dev:frontend": "cd frontend && npm start",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:ai": "cd ai-service && python app.py",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "setup": "npm run install:all && cd ai-service && pip install -r requirements.txt && python -m spacy download en_core_web_sm",
+    "start:ai": "cd ai-service && python app.py",
+    "start:backend": "cd backend && npm run dev",
+    "start:frontend": "cd frontend && npm start"
+  },
+  "keywords": ["fake-news", "ai", "nlp", "regional-languages"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}

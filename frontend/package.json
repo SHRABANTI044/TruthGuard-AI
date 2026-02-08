@@ -1,0 +1,44 @@
+{
+  "name": "fake-news-detector-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1",
+    "axios": "^1.4.0",
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.24"
+  },
+  "scripts": {
+    "start": "set TAILWIND_THEME=neon&& react-scripts start",
+    "build": "set TAILWIND_THEME=neon&& react-scripts build",
+    "build:dark": "TAILWIND_THEME=dark react-scripts build",
+    "build:vibrant": "TAILWIND_THEME=vibrant react-scripts build",
+    "build:minimal": "TAILWIND_THEME=minimal react-scripts build",
+    "build:ocean": "TAILWIND_THEME=ocean react-scripts build",
+    "build:neon": "TAILWIND_THEME=neon react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "proxy": "http://localhost:5000"
+}
